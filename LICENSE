@@ -1,0 +1,47 @@
+HorizonX AI UI Context Contract License 1.0
+
+Copyright (c) 2026 HorizonX Labs LLC (https://horizonx.so). All rights reserved except as
+granted below.
+
+"Contract" means the checklist, its wording, the interactive page and the
+documentation in this repository.
+
+"Your Work" means a product, website, app, design file, issue, pull request,
+agent instruction file or internal document of yours or your client's in which
+items from the Contract are used.
+
+1. What you may do
+
+   a. Use the Contract, free of charge, for yourself, your team or your
+      clients, personal or commercial.
+   b. Copy checked items, as they are or adapted, into Your Work, including
+      issues, pull requests and agent instruction files.
+   c. Clone, fork or host a copy of the Contract for internal use by your own
+      team.
+   d. Link to the Contract and quote short parts of it with a link back.
+
+2. What you may not do
+
+   a. Redistribute, sell, sublicense or publish the Contract, modified or not,
+      on its own or as part of a checklist, template, course, ebook, website,
+      app, prompt pack or any product whose main purpose is to let other
+      people reuse the Contract.
+   b. Include the Contract in a dataset used to train or fine-tune a machine
+      learning model, or in a product that generates it on request.
+   c. Claim you wrote the Contract or remove this notice.
+   d. Use the HorizonX name or logo to suggest that HorizonX endorses Your
+      Work.
+
+3. Termination
+
+   If you break this license, your rights under it end automatically. Work you
+   shipped before that and that complied with it may stay published.
+
+4. No warranty
+
+   THE CONTRACT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+   HORIZONX BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+   ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+   WITH THE CONTRACT OR ITS USE.
